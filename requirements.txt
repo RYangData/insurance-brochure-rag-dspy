@@ -1,0 +1,10 @@
+# Versions the staged code was import-tested with (Python 3.13).
+dspy==3.5.0
+llama-index-core==0.14.26
+llama-index-embeddings-openai==0.8.0
+llama-index-vector-stores-qdrant==0.11.0
+llama-parse==0.6.94
+nest-asyncio
+qdrant-client==1.20.1
+streamlit==1.68.0
+python-dotenv==1.2.4
